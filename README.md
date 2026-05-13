@@ -1,0 +1,1 @@
+Este projeto foi desenvolvido como atividade acadêmica e apresenta uma versão simples para fins de aprendizagem e demonstração dos conceitos básicos do React.
